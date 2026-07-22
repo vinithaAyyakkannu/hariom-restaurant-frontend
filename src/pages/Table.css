@@ -1,0 +1,239 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+.table-page{
+    background:linear-gradient(135deg,#fffdf8,#fff8f2);
+    padding:35px;
+    border-radius:24px;
+    border:1px solid rgba(255,200,120,.25);
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+    overflow:hidden;
+}
+
+.table-page h2{
+    color:#d97706;
+    font-size:36px;
+    font-weight:700;
+    margin-bottom:30px;
+}
+
+.table-form{
+    display:flex;
+    flex-wrap:wrap;
+    gap:18px;
+    margin-bottom:35px;
+}
+
+.table-form input{
+    flex:1;
+    min-width:240px;
+    padding:15px 18px;
+    border:1px solid #ececec;
+    border-radius:14px;
+    background:#fff;
+    font-size:15px;
+    outline:none;
+    transition:.35s;
+}
+
+.table-form input:hover{
+    border-color:#ffb74d;
+}
+
+.table-form input:focus{
+    border-color:#ff9800;
+    box-shadow:0 0 0 5px rgba(255,152,0,.12);
+}
+
+.table-form button{
+    padding:15px 30px;
+    border:none;
+    border-radius:14px;
+    background:linear-gradient(135deg,#ff9800,#ff7b00);
+    color:#fff;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.35s;
+    box-shadow:0 12px 25px rgba(255,152,0,.25);
+}
+
+.table-form button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 18px 35px rgba(255,152,0,.35);
+}
+
+.table-wrapper{
+    width:100%;
+    overflow-x:auto;
+    border-radius:18px;
+    background:#fff;
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+}
+
+.table-page table{
+    width:100%;
+    min-width:900px;
+    border-collapse:collapse;
+    background:#fff;
+}
+
+.table-page table thead{
+    background:linear-gradient(135deg,#ff9800,#ff7b00);
+}
+
+.table-page table th{
+    color:#fff;
+    padding:18px;
+    text-align:center;
+    font-size:15px;
+    font-weight:600;
+    white-space:nowrap;
+}
+
+.table-page table td{
+    padding:18px;
+    text-align:center;
+    color:#444;
+    border-bottom:1px solid #f2f2f2;
+}
+
+.table-page table tbody tr{
+    transition:background .3s ease;
+}
+
+.table-page table tbody tr:nth-child(even){
+    background:#fffdfa;
+}
+
+.table-page table tbody tr:hover{
+    background:#fff8f1;
+}
+
+.table-page img{
+    width:75px;
+    height:75px;
+    object-fit:cover;
+    border-radius:12px;
+    border:3px solid #fff;
+    box-shadow:0 10px 20px rgba(0,0,0,.12);
+    transition:.35s;
+}
+
+.table-page img:hover{
+    transform:scale(1.08);
+}
+
+.edit-btn{
+    background:linear-gradient(135deg,#4f8cff,#2563eb);
+    color:#fff;
+    border:none;
+    padding:10px 18px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:600;
+    margin-right:8px;
+    transition:.35s;
+}
+
+.edit-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 12px 20px rgba(37,99,235,.25);
+}
+
+.delete-btn{
+    background:linear-gradient(135deg,#ff5f6d,#dc3545);
+    color:#fff;
+    border:none;
+    padding:10px 18px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.35s;
+}
+
+.delete-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 12px 20px rgba(220,53,69,.25);
+}
+
+@media(max-width:992px){
+
+.table-page{
+    padding:25px;
+}
+
+.table-page h2{
+    font-size:30px;
+}
+
+}
+
+@media(max-width:768px){
+
+.table-page{
+    padding:20px;
+}
+
+.table-page h2{
+    text-align:center;
+    font-size:28px;
+}
+
+.table-form{
+    flex-direction:column;
+}
+
+.table-form input{
+    min-width:100%;
+}
+
+.table-form button{
+    width:100%;
+}
+
+.table-page table{
+    min-width:850px;
+}
+
+}
+
+@media(max-width:480px){
+
+.table-page{
+    padding:15px;
+    border-radius:18px;
+}
+
+.table-page h2{
+    font-size:24px;
+}
+
+.table-page table{
+    min-width:800px;
+}
+
+.table-page table th,
+.table-page table td{
+    padding:14px;
+    font-size:13px;
+}
+
+.table-page img{
+    width:60px;
+    height:60px;
+}
+
+.edit-btn,
+.delete-btn{
+    padding:8px 14px;
+    font-size:13px;
+}
+
+}

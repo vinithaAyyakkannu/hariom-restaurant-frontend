@@ -1,0 +1,444 @@
+/* ==========================================
+   GOOGLE FONT
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================================
+   SETTINGS PAGE
+========================================== */
+
+.settings-page{
+    font-family:'Poppins',sans-serif;
+    min-height:100vh;
+    padding:40px;
+    background:
+        linear-gradient(135deg,#fffdf8,#fff7ef,#fffaf4);
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+}
+
+/* ==========================================
+   CONTAINER
+========================================== */
+
+.settings-container{
+    width:100%;
+    max-width:1300px;
+
+    background:rgba(255,255,255,.88);
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.5);
+    border-radius:28px;
+
+    padding:40px;
+
+    box-shadow:
+    0 20px 45px rgba(0,0,0,.08),
+    0 10px 20px rgba(255,140,0,.08);
+
+    transition:.4s;
+}
+
+.settings-container:hover{
+    transform:translateY(-3px);
+}
+
+/* ==========================================
+   TITLE
+========================================== */
+
+.settings-container h2{
+    font-size:40px;
+    font-weight:700;
+    color:#d97706;
+    margin-bottom:10px;
+}
+
+.settings-container p{
+    color:#777;
+    font-size:16px;
+    line-height:1.7;
+    margin-bottom:35px;
+}
+
+/* ==========================================
+   FORM
+========================================== */
+
+.settings-page form{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(330px,1fr));
+
+    gap:28px;
+}
+
+/* ==========================================
+   FORM GROUP
+========================================== */
+
+.form-group{
+
+    display:flex;
+    flex-direction:column;
+
+}
+
+.form-group label{
+
+    margin-bottom:10px;
+
+    font-weight:600;
+
+    color:#444;
+
+    font-size:15px;
+
+}
+
+/* ==========================================
+   INPUTS
+========================================== */
+
+.form-group input,
+.form-group textarea{
+
+    width:100%;
+
+    padding:16px 18px;
+
+    border:1px solid #ececec;
+
+    border-radius:15px;
+
+    background:#ffffff;
+
+    font-size:15px;
+
+    color:#333;
+
+    transition:.35s;
+
+    box-sizing:border-box;
+
+}
+
+.form-group textarea{
+
+    min-height:140px;
+
+    resize:vertical;
+
+}
+
+.form-group input:hover,
+.form-group textarea:hover{
+
+    border-color:#ffb347;
+
+}
+
+.form-group input:focus,
+.form-group textarea:focus{
+
+    border-color:#ff9800;
+
+    box-shadow:
+    0 0 0 5px rgba(255,152,0,.12);
+
+    transform:translateY(-2px);
+
+}
+
+/* ==========================================
+   PLACEHOLDER
+========================================== */
+
+.form-group input::placeholder,
+.form-group textarea::placeholder{
+
+    color:#aaa;
+
+}
+
+/* ==========================================
+   FULL WIDTH
+========================================== */
+
+.full-width{
+
+    grid-column:1/-1;
+
+}
+
+/* ==========================================
+   QR IMAGE
+========================================== */
+
+.form-group img{
+
+    width:200px;
+
+    height:200px;
+
+    object-fit:contain;
+
+    background:#fff;
+
+    padding:15px;
+
+    border-radius:20px;
+
+    border:2px solid #ffe8cc;
+
+    box-shadow:
+
+    0 15px 35px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+}
+
+.form-group img:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:
+
+    0 25px 40px rgba(255,152,0,.20);
+
+}
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+.button-row{
+
+    grid-column:1/-1;
+
+    margin-top:10px;
+
+}
+
+.button-row button{
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:
+
+    linear-gradient(135deg,#ff9800,#ff7b00);
+
+    color:#fff;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    letter-spacing:.5px;
+
+    transition:.35s;
+
+    box-shadow:
+
+    0 15px 30px rgba(255,152,0,.25);
+
+}
+
+.button-row button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+
+    0 20px 40px rgba(255,152,0,.35);
+
+}
+
+.button-row button:active{
+
+    transform:scale(.98);
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:1200px){
+
+.settings-container{
+
+padding:35px;
+
+}
+
+}
+
+@media(max-width:992px){
+
+.settings-page{
+
+padding:25px;
+
+}
+
+.settings-container{
+
+padding:30px;
+
+}
+
+.settings-container h2{
+
+font-size:34px;
+
+}
+
+.settings-page form{
+
+grid-template-columns:1fr;
+
+}
+
+.full-width{
+
+grid-column:auto;
+
+}
+
+}
+
+/* Tablet */
+
+@media(max-width:768px){
+
+.settings-page{
+
+padding:18px;
+
+}
+
+.settings-container{
+
+padding:25px;
+
+border-radius:22px;
+
+}
+
+.settings-container h2{
+
+font-size:30px;
+
+text-align:center;
+
+}
+
+.settings-container p{
+
+text-align:center;
+
+font-size:15px;
+
+}
+
+.form-group img{
+
+width:170px;
+
+height:170px;
+
+margin:auto;
+
+}
+
+.button-row button{
+
+padding:16px;
+
+font-size:16px;
+
+}
+
+}
+
+/* Mobile */
+
+@media(max-width:480px){
+
+.settings-page{
+
+padding:12px;
+
+}
+
+.settings-container{
+
+padding:18px;
+
+border-radius:18px;
+
+}
+
+.settings-container h2{
+
+font-size:24px;
+
+}
+
+.settings-container p{
+
+font-size:14px;
+
+}
+
+.form-group label{
+
+font-size:14px;
+
+}
+
+.form-group input,
+.form-group textarea{
+
+padding:14px;
+
+font-size:14px;
+
+border-radius:12px;
+
+}
+
+.form-group img{
+
+width:140px;
+
+height:140px;
+
+}
+
+.button-row button{
+
+padding:14px;
+
+font-size:15px;
+
+border-radius:12px;
+
+}
+
+}

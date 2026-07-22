@@ -1,0 +1,181 @@
+.table-card{
+
+    position:relative;
+    background:#fff;
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.table-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+}
+
+.available{
+
+    border-top:6px solid #28a745;
+
+}
+
+.occupied{
+
+    border-top:6px solid #dc3545;
+
+}
+
+.status-badge{
+
+    position:absolute;
+    top:15px;
+    right:15px;
+    padding:6px 14px;
+    border-radius:30px;
+    color:#fff;
+    font-size:13px;
+    font-weight:600;
+
+}
+
+.available .status-badge{
+
+    background:#28a745;
+
+}
+
+.occupied .status-badge{
+
+    background:#dc3545;
+
+}
+
+.table-image{
+
+    margin-top:15px;
+    margin-bottom:15px;
+
+}
+
+.table-image img{
+
+    width:130px;
+    height:110px;
+    object-fit:contain;
+    transition:.35s;
+
+}
+
+.table-card:hover .table-image img{
+
+    transform:scale(1.08);
+
+}
+
+.table-title{
+
+    margin-bottom:20px;
+    font-size:26px;
+    color:#333;
+
+}
+
+.table-info{
+
+    background:#f8f9fa;
+    border-radius:12px;
+    padding:15px;
+    margin-bottom:20px;
+
+}
+
+.info-row{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 0;
+    border-bottom:1px solid #eee;
+
+}
+
+.info-row:last-child{
+
+    border:none;
+
+}
+
+.available-text{
+
+    color:#28a745;
+    font-weight:bold;
+
+}
+
+.occupied-text{
+
+    color:#dc3545;
+    font-weight:bold;
+
+}
+
+.open-btn,
+.free-btn{
+
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:40px;
+    color:#fff;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+    transition:.3s;
+
+}
+
+.open-btn{
+
+    background:linear-gradient(135deg,#28a745,#20c997);
+
+}
+
+.free-btn{
+
+    background:linear-gradient(135deg,#ff6b35,#ff3d00);
+
+}
+
+.open-btn:hover,
+.free-btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+@media(max-width:768px){
+
+.table-card{
+
+    padding:20px;
+
+}
+
+.table-image img{
+
+    width:100px;
+    height:90px;
+
+}
+
+.table-title{
+
+    font-size:22px;
+
+}
+
+}

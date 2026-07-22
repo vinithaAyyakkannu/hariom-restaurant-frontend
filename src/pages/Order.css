@@ -1,0 +1,284 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+.order-page{
+    width:100%;
+    min-height:100vh;
+    padding:35px;
+    background:linear-gradient(135deg,#fffdf8,#fff7ef,#fffaf4);
+}
+
+.order-page h2{
+    text-align:center;
+    font-size:38px;
+    font-weight:700;
+    color:#d97706;
+    margin-bottom:35px;
+    letter-spacing:.5px;
+}
+
+.order-table-wrapper{
+    width:100%;
+    overflow-x:auto;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(18px);
+    border-radius:24px;
+    border:1px solid rgba(255,210,150,.25);
+    box-shadow:0 20px 45px rgba(0,0,0,.08);
+}
+
+.order-table{
+    width:100%;
+    min-width:1150px;
+    border-collapse:collapse;
+    background:#fff;
+}
+
+.order-table thead{
+    background:linear-gradient(135deg,#ff9800,#ff7b00);
+}
+
+.order-table th{
+    padding:18px;
+    color:#fff;
+    text-align:center;
+    font-size:15px;
+    font-weight:600;
+    white-space:nowrap;
+}
+
+.order-table td{
+    padding:18px;
+    text-align:center;
+    color:#444;
+    border-bottom:1px solid #f2f2f2;
+    transition:.3s;
+}
+
+.order-table tbody tr{
+    transition:.3s;
+}
+
+.order-table tbody tr:nth-child(even){
+    background:#fffdfa;
+}
+
+.order-table tbody tr:hover{
+    background:#fff7ec;
+}
+
+.status-select{
+    width:170px;
+    padding:12px 15px;
+    border:1px solid #ececec;
+    border-radius:14px;
+    background:#fff;
+    font-size:14px;
+    color:#444;
+    outline:none;
+    cursor:pointer;
+    transition:.35s;
+}
+
+.status-select:hover{
+    border-color:#ffc46b;
+}
+
+.status-select:focus{
+    border-color:#ff9800;
+    box-shadow:0 0 0 5px rgba(255,152,0,.12);
+}
+
+.action-buttons{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.view-btn,
+.delete-btn{
+    border:none;
+    border-radius:12px;
+    padding:10px 18px;
+    color:#fff;
+    font-size:14px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.35s;
+}
+
+.view-btn{
+    background:linear-gradient(135deg,#60a5fa,#2563eb);
+    box-shadow:0 10px 20px rgba(37,99,235,.18);
+}
+
+.view-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 15px 28px rgba(37,99,235,.28);
+}
+
+.delete-btn{
+    background:linear-gradient(135deg,#fb7185,#dc2626);
+    box-shadow:0 10px 20px rgba(220,38,38,.18);
+}
+
+.delete-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 15px 28px rgba(220,38,38,.28);
+}
+
+.view-btn:active,
+.delete-btn:active{
+    transform:scale(.97);
+}
+
+@media(max-width:1200px){
+
+.order-page{
+    padding:28px;
+}
+
+.order-page h2{
+    font-size:34px;
+}
+
+.order-table{
+    min-width:1100px;
+}
+
+}
+
+@media(max-width:992px){
+
+.order-page{
+    padding:22px;
+}
+
+.order-page h2{
+    font-size:30px;
+}
+
+.order-table{
+    min-width:1000px;
+}
+
+.status-select{
+    width:150px;
+}
+
+}
+
+@media(max-width:768px){
+
+.order-page{
+    padding:18px;
+}
+
+.order-page h2{
+    font-size:26px;
+}
+
+.order-table-wrapper{
+    border-radius:18px;
+}
+
+.order-table{
+    min-width:950px;
+}
+
+.order-table th,
+.order-table td{
+    padding:15px;
+    font-size:14px;
+}
+
+.status-select{
+    width:140px;
+    padding:10px 12px;
+    font-size:13px;
+}
+
+.view-btn,
+.delete-btn{
+    padding:9px 16px;
+    font-size:13px;
+}
+
+}
+
+@media(max-width:576px){
+
+.order-page{
+    padding:14px;
+}
+
+.order-page h2{
+    font-size:24px;
+}
+
+.order-table{
+    min-width:900px;
+}
+
+.order-table th,
+.order-table td{
+    padding:14px;
+    font-size:13px;
+}
+
+.status-select{
+    width:130px;
+}
+
+.action-buttons{
+    flex-direction:column;
+}
+
+.view-btn,
+.delete-btn{
+    width:100%;
+}
+
+}
+
+@media(max-width:420px){
+
+.order-page{
+    padding:10px;
+}
+
+.order-page h2{
+    font-size:22px;
+}
+
+.order-table{
+    min-width:850px;
+}
+
+.order-table th,
+.order-table td{
+    padding:12px;
+    font-size:12px;
+}
+
+.status-select{
+    width:120px;
+    padding:9px;
+    font-size:12px;
+}
+
+.view-btn,
+.delete-btn{
+    padding:8px 12px;
+    font-size:12px;
+}
+
+}

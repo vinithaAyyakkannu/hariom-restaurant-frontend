@@ -1,0 +1,258 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+.payment-page{
+    min-height:100vh;
+    padding:35px;
+    background:linear-gradient(135deg,#fffdf8,#fff7ef,#fffaf4);
+}
+
+.payment-page h2{
+    font-size:38px;
+    font-weight:700;
+    color:#d97706;
+    margin-bottom:30px;
+}
+
+.payment-page form{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:18px;
+    margin-bottom:35px;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(18px);
+    padding:30px;
+    border-radius:24px;
+    border:1px solid rgba(255,210,150,.25);
+    box-shadow:0 20px 45px rgba(0,0,0,.08);
+}
+
+.payment-page input,
+.payment-page select{
+    width:100%;
+    padding:15px 18px;
+    border:1px solid #ececec;
+    border-radius:15px;
+    background:#fff;
+    outline:none;
+    font-size:15px;
+    color:#444;
+    transition:.35s;
+}
+
+.payment-page input:hover,
+.payment-page select:hover{
+    border-color:#ffc46b;
+}
+
+.payment-page input:focus,
+.payment-page select:focus{
+    border-color:#ff9800;
+    box-shadow:0 0 0 5px rgba(255,152,0,.12);
+}
+
+.payment-page button{
+    padding:15px;
+    border:none;
+    border-radius:15px;
+    background:linear-gradient(135deg,#ff9800,#ff7b00);
+    color:#fff;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.35s;
+    box-shadow:0 15px 30px rgba(255,152,0,.25);
+}
+
+.payment-page button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 20px 40px rgba(255,152,0,.35);
+}
+
+.payment-page button:active{
+    transform:scale(.98);
+}
+
+.payment-page table{
+    width:100%;
+    min-width:900px;
+    border-collapse:collapse;
+    background:#fff;
+    border-radius:24px;
+    overflow:hidden;
+    box-shadow:0 20px 45px rgba(0,0,0,.08);
+}
+
+.payment-page thead{
+    background:linear-gradient(135deg,#ff9800,#ff7b00);
+}
+
+.payment-page table th{
+    color:#fff;
+    padding:18px;
+    text-align:center;
+    font-size:15px;
+    font-weight:600;
+}
+
+.payment-page table td{
+    padding:18px;
+    text-align:center;
+    color:#444;
+    border-bottom:1px solid #f3f3f3;
+    transition:.3s;
+}
+
+.payment-page tbody tr{
+    transition:.3s;
+}
+
+.payment-page tbody tr:nth-child(even){
+    background:#fffdfa;
+}
+
+.payment-page tbody tr:hover{
+    background:#fff7ec;
+}
+
+.delete-btn{
+    background:linear-gradient(135deg,#fb7185,#dc2626);
+    color:#fff;
+    border:none;
+    padding:10px 18px;
+    border-radius:12px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.35s;
+    box-shadow:0 10px 20px rgba(220,38,38,.18);
+}
+
+.delete-btn:hover{
+    transform:translateY(-2px);
+    box-shadow:0 15px 30px rgba(220,38,38,.30);
+}
+
+.delete-btn:active{
+    transform:scale(.98);
+}
+
+@media(max-width:1200px){
+
+.payment-page{
+    padding:30px;
+}
+
+.payment-page h2{
+    font-size:34px;
+}
+
+}
+
+@media(max-width:992px){
+
+.payment-page{
+    padding:22px;
+}
+
+.payment-page h2{
+    font-size:30px;
+}
+
+.payment-page form{
+    grid-template-columns:1fr;
+    padding:25px;
+}
+
+.payment-page{
+    overflow-x:auto;
+}
+
+.payment-page table{
+    min-width:900px;
+}
+
+}
+
+@media(max-width:768px){
+
+.payment-page{
+    padding:18px;
+}
+
+.payment-page h2{
+    font-size:26px;
+    text-align:center;
+}
+
+.payment-page form{
+    padding:20px;
+    border-radius:20px;
+}
+
+.payment-page input,
+.payment-page select{
+    padding:14px;
+    font-size:14px;
+}
+
+.payment-page button{
+    padding:14px;
+    font-size:14px;
+}
+
+.payment-page table th,
+.payment-page table td{
+    padding:15px;
+    font-size:14px;
+}
+
+}
+
+@media(max-width:480px){
+
+.payment-page{
+    padding:12px;
+}
+
+.payment-page h2{
+    font-size:22px;
+}
+
+.payment-page form{
+    padding:16px;
+    border-radius:18px;
+}
+
+.payment-page input,
+.payment-page select{
+    padding:12px;
+    font-size:13px;
+}
+
+.payment-page button{
+    padding:12px;
+    font-size:13px;
+}
+
+.payment-page table{
+    min-width:800px;
+}
+
+.payment-page table th,
+.payment-page table td{
+    padding:12px;
+    font-size:13px;
+}
+
+.delete-btn{
+    padding:8px 14px;
+    font-size:12px;
+}
+
+}

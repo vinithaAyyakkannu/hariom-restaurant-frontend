@@ -1,0 +1,396 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.hero{
+    position:relative;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:120px 8%;
+    overflow:hidden;
+    background:linear-gradient(135deg,#fffdf8,#fff6eb);
+}
+
+/* Background Shapes */
+
+.hero::before{
+    content:"";
+    position:absolute;
+    width:650px;
+    height:650px;
+    background:linear-gradient(135deg,#ff9800,#ff6b00);
+    border-radius:50%;
+    top:-280px;
+    right:-180px;
+    opacity:.08;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    width:350px;
+    height:350px;
+    background:#ff9800;
+    border-radius:50%;
+    left:-120px;
+    bottom:-150px;
+    opacity:.05;
+}
+
+/* Overlay */
+
+.hero-overlay{
+    position:absolute;
+    inset:0;
+    background:url("/banner.jpg") center/cover;
+    opacity:.08;
+}
+
+/* ==========================================
+   LEFT CONTENT
+========================================== */
+
+.hero-content{
+    width:55%;
+    z-index:2;
+    animation:fadeLeft 1s ease;
+}
+
+/* Tag */
+
+.tag{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:12px 25px;
+    background:rgba(255,255,255,.85);
+    backdrop-filter:blur(10px);
+    border-radius:40px;
+    color:#ff7b00;
+    font-weight:600;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    margin-bottom:30px;
+}
+
+/* Heading */
+
+.hero h1{
+    font-size:68px;
+    font-weight:800;
+    line-height:1.15;
+    color:#222;
+    margin-bottom:25px;
+}
+
+.hero h1 span{
+    color:#ff7b00;
+}
+
+/* Description */
+
+.hero p{
+    max-width:650px;
+    font-size:19px;
+    color:#666;
+    line-height:1.9;
+    margin-bottom:35px;
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.hero-buttons{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-bottom:45px;
+}
+
+.order-btn{
+    padding:17px 38px;
+    background:linear-gradient(135deg,#ff9800,#ff6b00);
+    color:white;
+    text-decoration:none;
+    border-radius:40px;
+    font-weight:700;
+    transition:.35s;
+    box-shadow:0 15px 30px rgba(255,152,0,.30);
+}
+
+.order-btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 20px 35px rgba(255,152,0,.45);
+}
+
+.cart-btn2{
+    padding:17px 38px;
+    border-radius:40px;
+    border:2px solid #ff7b00;
+    background:white;
+    color:#ff7b00;
+    text-decoration:none;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-weight:700;
+    transition:.35s;
+}
+
+.cart-btn2:hover{
+    background:#ff7b00;
+    color:white;
+}
+
+/* ==========================================
+   STATS
+========================================== */
+
+.hero-stats{
+    display:flex;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.hero-stats div{
+    background:white;
+    padding:20px 25px;
+    border-radius:20px;
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+    min-width:150px;
+    transition:.35s;
+}
+
+.hero-stats div:hover{
+    transform:translateY(-5px);
+}
+
+.hero-stats h2{
+    color:#ff7b00;
+    font-size:34px;
+    margin-bottom:6px;
+}
+
+.hero-stats span{
+    color:#666;
+    font-size:15px;
+}
+
+/* ==========================================
+   IMAGE
+========================================== */
+
+.hero-image{
+    width:42%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:2;
+    animation:float 5s ease-in-out infinite;
+}
+
+.hero-image img{
+    width:520px;
+    max-width:100%;
+    filter:drop-shadow(0 30px 45px rgba(0,0,0,.25));
+}
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes float{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-18px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+@keyframes fadeLeft{
+
+from{
+opacity:0;
+transform:translateX(-60px);
+}
+
+to{
+opacity:1;
+transform:translateX(0);
+}
+
+}
+
+/* ==========================================
+   LAPTOP
+========================================== */
+
+@media(max-width:1200px){
+
+.hero h1{
+font-size:56px;
+}
+
+.hero-image img{
+width:450px;
+}
+
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media(max-width:992px){
+
+.hero{
+flex-direction:column-reverse;
+text-align:center;
+padding:130px 6% 80px;
+}
+
+.hero-content{
+width:100%;
+}
+
+.hero-image{
+width:100%;
+margin-bottom:40px;
+}
+
+.hero-image img{
+width:420px;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+.hero p{
+margin:auto auto 35px;
+}
+
+.hero-buttons{
+justify-content:center;
+}
+
+.hero-stats{
+justify-content:center;
+}
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:768px){
+
+.hero{
+padding:120px 20px 60px;
+}
+
+.hero h1{
+font-size:38px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+.hero-image img{
+width:330px;
+}
+
+.hero-buttons{
+flex-direction:column;
+align-items:center;
+}
+
+.order-btn,
+.cart-btn2{
+width:100%;
+max-width:280px;
+justify-content:center;
+}
+
+.hero-stats{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+width:100%;
+}
+
+.hero-stats div{
+min-width:auto;
+padding:18px;
+}
+
+.hero-stats h2{
+font-size:28px;
+}
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media(max-width:480px){
+
+.hero{
+padding:110px 15px 50px;
+}
+
+.tag{
+font-size:13px;
+padding:10px 18px;
+}
+
+.hero h1{
+font-size:30px;
+}
+
+.hero p{
+font-size:15px;
+line-height:1.7;
+}
+
+.hero-image img{
+width:260px;
+}
+
+.hero-stats{
+grid-template-columns:1fr;
+}
+
+.hero-stats h2{
+font-size:26px;
+}
+
+.order-btn,
+.cart-btn2{
+padding:15px;
+font-size:15px;
+}
+
+}

@@ -1,0 +1,286 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+.tables-page{
+    padding:30px;
+    background:#f5f7fb;
+    min-height:100vh;
+}
+
+.page-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:35px;
+}
+
+.page-header h1{
+    font-size:34px;
+    color:#222;
+    font-weight:700;
+}
+
+.page-header p{
+    color:#777;
+    margin-top:6px;
+}
+
+.section-title{
+    font-size:28px;
+    color:#333;
+    margin:35px 0 20px;
+    font-weight:700;
+}
+
+.table-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.running-card,
+.table-card{
+    background:#fff;
+    border-radius:18px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.running-card:hover,
+.table-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 18px 35px rgba(0,0,0,.15);
+}
+
+.running-card{
+    border-top:6px solid #e53935;
+}
+
+.table-card{
+    border-top:6px solid #2ecc71;
+}
+
+.table-number{
+    font-size:24px;
+    font-weight:700;
+    color:#222;
+    margin-bottom:18px;
+}
+
+.table-image{
+    width:130px;
+    height:130px;
+    object-fit:contain;
+    margin:0 auto 18px;
+    display:block;
+}
+
+.available,
+.occupied{
+    display:inline-block;
+    padding:8px 18px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+    margin:15px 0;
+}
+
+.available{
+    background:#d4edda;
+    color:#1b8f3f;
+}
+
+.occupied{
+    background:#ffe1e1;
+    color:#d32f2f;
+}
+
+.seat-text{
+    color:#666;
+    font-size:15px;
+    margin-top:10px;
+}
+
+.free-btn{
+    width:100%;
+    border:none;
+    background:#0d6efd;
+    color:#fff;
+    padding:13px;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+    margin-top:15px;
+}
+
+.free-btn:hover{
+    background:#0b5ed7;
+}
+
+.modal-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.45);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.modal-box{
+    width:420px;
+    background:#fff;
+    border-radius:18px;
+    padding:30px;
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+}
+
+.modal-box h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#333;
+}
+
+.modal-box p{
+    margin-bottom:20px;
+    color:#555;
+}
+
+.modal-box select{
+    width:100%;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:15px;
+    outline:none;
+}
+
+.modal-buttons{
+    display:flex;
+    gap:15px;
+    margin-top:25px;
+}
+
+.change-btn{
+    flex:1;
+    border:none;
+    padding:12px;
+    border-radius:10px;
+    background:#28a745;
+    color:#fff;
+    font-size:15px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.change-btn:hover{
+    background:#218838;
+}
+
+.cancel-btn{
+    flex:1;
+    border:none;
+    padding:12px;
+    border-radius:10px;
+    background:#dc3545;
+    color:#fff;
+    font-size:15px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.cancel-btn:hover{
+    background:#bb2d3b;
+}
+
+.open-btn{
+    width:100%;
+    margin-top:15px;
+    padding:12px;
+    border:none;
+    border-radius:30px;
+    background:linear-gradient(135deg,#ff7a18,#ff4b2b);
+    color:#fff;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.open-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 18px rgba(255,107,0,.3);
+}
+@media(max-width:992px){
+
+.table-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:768px){
+
+.tables-page{
+    padding:18px;
+}
+
+.page-header{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:10px;
+}
+
+.page-header h1{
+    font-size:28px;
+}
+
+.section-title{
+    font-size:24px;
+}
+
+.table-grid{
+    grid-template-columns:1fr;
+}
+
+.modal-box{
+    width:95%;
+    padding:22px;
+}
+
+.modal-buttons{
+    flex-direction:column;
+}
+
+}
+
+@media(max-width:480px){
+
+.page-header h1{
+    font-size:24px;
+}
+
+.table-number{
+    font-size:20px;
+}
+
+.table-image{
+    width:100px;
+    height:100px;
+}
+
+.free-btn,
+.change-btn,
+.cancel-btn{
+    font-size:14px;
+}
+
+}

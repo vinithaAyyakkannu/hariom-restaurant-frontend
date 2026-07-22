@@ -1,0 +1,146 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fffaf5;
+}
+
+/* Navbar */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 70px;
+    background:white;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#d35400;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+    font-weight:600;
+}
+
+.nav-links a:hover{
+    color:#d35400;
+}
+
+/* Hero */
+
+.hero{
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=1600");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    text-align:center;
+    color:white;
+}
+
+.hero-content h1{
+    font-size:60px;
+}
+
+.hero-content p{
+    font-size:24px;
+    margin:20px 0;
+}
+
+.hero-content button{
+    padding:15px 35px;
+    border:none;
+    background:#ff9800;
+    color:white;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.hero-content button:hover{
+    background:#e68900;
+}
+.menu-section{
+    padding:70px;
+}
+
+.menu-section h2{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.menu-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.menu-card:hover{
+    transform:translateY(-8px);
+}
+
+.menu-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.menu-card h3{
+    margin:15px;
+}
+
+.menu-card p{
+    margin:15px;
+    color:#555;
+}
+
+.menu-card h4{
+    margin:15px;
+    color:#d35400;
+}
+
+.menu-card button{
+    width:90%;
+    margin:15px;
+    padding:12px;
+    border:none;
+    background:#ff9800;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.menu-card button:hover{
+    background:#e67e22;
+}

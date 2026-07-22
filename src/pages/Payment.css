@@ -1,0 +1,163 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+.payment-page{
+    max-width:900px;
+    min-height:100vh;
+    margin:0 auto;
+    padding:50px 20px;
+    background:linear-gradient(135deg,#fffdf8,#fff7ef,#fffaf4);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.payment-page h2{
+    font-size:38px;
+    font-weight:700;
+    color:#d97706;
+    margin-bottom:12px;
+    text-align:center;
+}
+
+.payment-page p{
+    color:#666;
+    font-size:16px;
+    margin-bottom:35px;
+    text-align:center;
+}
+
+.payment-card{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:35px;
+    flex-wrap:wrap;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,210,150,.25);
+    border-radius:28px;
+    padding:40px;
+    box-shadow:0 20px 45px rgba(0,0,0,.08);
+}
+
+.cash-btn,
+.online-btn{
+    width:240px;
+    padding:22px;
+    border:none;
+    border-radius:18px;
+    color:#fff;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.35s;
+    letter-spacing:.3px;
+}
+
+.cash-btn{
+    background:linear-gradient(135deg,#34d399,#16a34a);
+    box-shadow:0 15px 30px rgba(22,163,74,.22);
+}
+
+.cash-btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 20px 40px rgba(22,163,74,.30);
+}
+
+.online-btn{
+    background:linear-gradient(135deg,#60a5fa,#2563eb);
+    box-shadow:0 15px 30px rgba(37,99,235,.22);
+}
+
+.online-btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 20px 40px rgba(37,99,235,.30);
+}
+
+.cash-btn:active,
+.online-btn:active{
+    transform:scale(.98);
+}
+
+@media(max-width:992px){
+
+.payment-page{
+    padding:40px 18px;
+}
+
+.payment-page h2{
+    font-size:32px;
+}
+
+.payment-card{
+    padding:30px;
+}
+
+}
+
+@media(max-width:768px){
+
+.payment-page{
+    padding:30px 15px;
+}
+
+.payment-page h2{
+    font-size:28px;
+}
+
+.payment-page p{
+    font-size:15px;
+}
+
+.payment-card{
+    flex-direction:column;
+    gap:20px;
+    padding:25px;
+    border-radius:22px;
+}
+
+.cash-btn,
+.online-btn{
+    width:100%;
+    max-width:320px;
+    font-size:17px;
+}
+
+}
+
+@media(max-width:480px){
+
+.payment-page{
+    padding:20px 12px;
+}
+
+.payment-page h2{
+    font-size:24px;
+}
+
+.payment-page p{
+    font-size:14px;
+}
+
+.payment-card{
+    padding:20px;
+    border-radius:18px;
+}
+
+.cash-btn,
+.online-btn{
+    padding:18px;
+    font-size:15px;
+    border-radius:15px;
+}
+
+}

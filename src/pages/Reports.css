@@ -1,0 +1,295 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+.reports-page{
+    min-height:100vh;
+    padding:35px;
+    background:linear-gradient(135deg,#fffdf8,#fff7ef,#fffaf4);
+}
+
+.reports-page h2{
+    font-size:38px;
+    font-weight:700;
+    color:#d97706;
+    margin-bottom:30px;
+}
+
+.report-filter{
+    display:flex;
+    flex-wrap:wrap;
+    gap:18px;
+    align-items:center;
+    padding:28px;
+    margin-bottom:35px;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(18px);
+    border-radius:24px;
+    border:1px solid rgba(255,210,150,.25);
+    box-shadow:0 20px 45px rgba(0,0,0,.08);
+}
+
+.report-filter select,
+.report-filter input{
+    flex:1;
+    min-width:180px;
+    padding:15px 18px;
+    border:1px solid #ececec;
+    border-radius:15px;
+    background:#fff;
+    outline:none;
+    font-size:15px;
+    color:#444;
+    transition:.35s;
+}
+
+.report-filter select:hover,
+.report-filter input:hover{
+    border-color:#ffc46b;
+}
+
+.report-filter select:focus,
+.report-filter input:focus{
+    border-color:#ff9800;
+    box-shadow:0 0 0 5px rgba(255,152,0,.12);
+}
+
+.load-btn,
+.pdf-btn{
+    border:none;
+    border-radius:15px;
+    padding:15px 28px;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.35s;
+    color:#fff;
+}
+
+.load-btn{
+    background:linear-gradient(135deg,#60a5fa,#2563eb);
+    box-shadow:0 15px 30px rgba(37,99,235,.22);
+}
+
+.load-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 20px 40px rgba(37,99,235,.30);
+}
+
+.pdf-btn{
+    background:linear-gradient(135deg,#fb7185,#dc2626);
+    box-shadow:0 15px 30px rgba(220,38,38,.22);
+}
+
+.pdf-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 20px 40px rgba(220,38,38,.30);
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:22px;
+    margin-bottom:35px;
+}
+
+.card{
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(18px);
+    border-radius:22px;
+    padding:28px;
+    text-align:center;
+    border:1px solid rgba(255,210,150,.20);
+    box-shadow:0 18px 40px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.card h3{
+    color:#666;
+    font-size:20px;
+    margin-bottom:15px;
+}
+
+.card p{
+    font-size:38px;
+    font-weight:700;
+    color:#ff9800;
+    word-break:break-word;
+}
+
+.charts{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(420px,1fr));
+    gap:25px;
+}
+
+.chart-box{
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(18px);
+    border-radius:22px;
+    padding:25px;
+    border:1px solid rgba(255,210,150,.20);
+    box-shadow:0 18px 40px rgba(0,0,0,.08);
+}
+
+.chart-box canvas{
+    width:100% !important;
+    height:350px !important;
+}
+
+@media(max-width:1200px){
+
+.reports-page{
+    padding:28px;
+}
+
+.reports-page h2{
+    font-size:34px;
+}
+
+.charts{
+    grid-template-columns:1fr;
+}
+
+}
+
+@media(max-width:992px){
+
+.reports-page{
+    padding:22px;
+}
+
+.reports-page h2{
+    font-size:30px;
+}
+
+.report-filter{
+    flex-direction:column;
+    align-items:stretch;
+}
+
+.report-filter select,
+.report-filter input,
+.load-btn,
+.pdf-btn{
+    width:100%;
+}
+
+.cards{
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+}
+
+}
+
+@media(max-width:768px){
+
+.reports-page{
+    padding:18px;
+}
+
+.reports-page h2{
+    text-align:center;
+    font-size:26px;
+}
+
+.report-filter{
+    padding:20px;
+    border-radius:20px;
+}
+
+.report-filter select,
+.report-filter input{
+    padding:14px;
+    font-size:14px;
+}
+
+.load-btn,
+.pdf-btn{
+    padding:14px;
+    font-size:14px;
+}
+
+.cards{
+    grid-template-columns:1fr;
+}
+
+.card{
+    padding:22px;
+}
+
+.card h3{
+    font-size:18px;
+}
+
+.card p{
+    font-size:30px;
+}
+
+.chart-box{
+    padding:18px;
+    overflow-x:auto;
+}
+
+.chart-box canvas{
+    height:300px !important;
+}
+
+}
+
+@media(max-width:480px){
+
+.reports-page{
+    padding:12px;
+}
+
+.reports-page h2{
+    font-size:22px;
+}
+
+.report-filter{
+    padding:16px;
+}
+
+.report-filter select,
+.report-filter input{
+    padding:12px;
+    font-size:13px;
+}
+
+.load-btn,
+.pdf-btn{
+    padding:12px;
+    font-size:13px;
+}
+
+.card{
+    padding:18px;
+}
+
+.card h3{
+    font-size:17px;
+}
+
+.card p{
+    font-size:26px;
+}
+
+.chart-box{
+    padding:15px;
+    border-radius:18px;
+}
+
+.chart-box canvas{
+    height:260px !important;
+}
+
+}

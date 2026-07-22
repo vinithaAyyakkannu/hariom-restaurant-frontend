@@ -1,0 +1,301 @@
+/* ==========================
+   GLOBAL
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f5f7fb;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ==========================
+   PAGE
+========================== */
+
+.category-page{
+    width:100%;
+    padding:30px;
+}
+
+.category-page h2{
+    font-size:32px;
+    color:#222;
+    margin-bottom:25px;
+    font-weight:700;
+}
+
+/* ==========================
+   FORM
+========================== */
+
+.category-form{
+    display:grid;
+    grid-template-columns:1fr 1fr auto;
+    gap:20px;
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    margin-bottom:30px;
+}
+
+.category-form input{
+    width:100%;
+    padding:14px 16px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:15px;
+    outline:none;
+    transition:.3s;
+}
+
+.category-form input:focus{
+    border-color:#ff9800;
+    box-shadow:0 0 8px rgba(255,152,0,.2);
+}
+
+.category-form button{
+    padding:14px 25px;
+    background:#ff9800;
+    color:#fff;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.category-form button:hover{
+    background:#f57c00;
+    transform:translateY(-2px);
+}
+
+/* ==========================
+   TABLE CARD
+========================== */
+
+.category-table{
+    background:#fff;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    overflow:hidden;
+}
+
+.table-responsive{
+    overflow-x:auto;
+}
+
+/* ==========================
+   TABLE
+========================== */
+
+.category-table table{
+    width:100%;
+    min-width:700px;
+    border-collapse:collapse;
+}
+
+.category-table thead{
+    background:#1f2937;
+}
+
+.category-table th{
+    color:#fff;
+    padding:18px;
+    font-size:15px;
+    text-align:center;
+    font-weight:600;
+}
+
+.category-table td{
+    padding:18px;
+    text-align:center;
+    border-bottom:1px solid #eee;
+    font-size:15px;
+}
+
+.category-table tbody tr:hover{
+    background:#fafafa;
+}
+
+/* ==========================
+   IMAGE
+========================== */
+
+.category-table img{
+    width:80px;
+    height:80px;
+    object-fit:cover;
+    border-radius:10px;
+    border:1px solid #ddd;
+}
+
+/* ==========================
+   ACTION BUTTONS
+========================== */
+
+.action-buttons{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+}
+
+.edit-btn,
+.delete-btn{
+    border:none;
+    border-radius:8px;
+    padding:10px 18px;
+    font-size:14px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.edit-btn{
+    background:#28a745;
+    color:#fff;
+}
+
+.edit-btn:hover{
+    background:#218838;
+}
+
+.delete-btn{
+    background:#dc3545;
+    color:#fff;
+}
+
+.delete-btn:hover{
+    background:#bb2d3b;
+}
+
+/* ==========================
+   NO DATA
+========================== */
+
+.no-data{
+    text-align:center;
+    padding:30px;
+    color:#777;
+    font-size:17px;
+}
+
+/* ==========================
+   SCROLLBAR
+========================== */
+
+.table-responsive::-webkit-scrollbar{
+    height:8px;
+}
+
+.table-responsive::-webkit-scrollbar-track{
+    background:#f1f1f1;
+}
+
+.table-responsive::-webkit-scrollbar-thumb{
+    background:#bbb;
+    border-radius:10px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb:hover{
+    background:#999;
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media(max-width:992px){
+
+.category-page{
+    padding:20px;
+}
+
+.category-form{
+    grid-template-columns:1fr;
+}
+
+.category-form button{
+    width:100%;
+}
+
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:768px){
+
+.category-page{
+    padding:15px;
+}
+
+.category-page h2{
+    font-size:26px;
+    text-align:center;
+}
+
+.category-table table{
+    min-width:650px;
+}
+
+.category-table img{
+    width:60px;
+    height:60px;
+}
+
+.action-buttons{
+    flex-direction:column;
+    gap:8px;
+}
+
+.edit-btn,
+.delete-btn{
+    width:100%;
+}
+
+}
+
+/* ==========================
+   SMALL MOBILE
+========================== */
+
+@media(max-width:480px){
+
+.category-page{
+    padding:12px;
+}
+
+.category-page h2{
+    font-size:22px;
+}
+
+.category-form{
+    padding:18px;
+}
+
+.category-form input{
+    padding:12px;
+    font-size:14px;
+}
+
+.category-form button{
+    padding:12px;
+    font-size:15px;
+}
+
+.category-table th,
+.category-table td{
+    padding:14px;
+    font-size:14px;
+}
+
+}

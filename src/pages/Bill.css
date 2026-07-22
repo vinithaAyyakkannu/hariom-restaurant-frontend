@@ -1,0 +1,249 @@
+/* ===========================
+   BILL MANAGEMENT PAGE
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f4f6f9;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main Container */
+
+.bill-management{
+    width:100%;
+    background:#fff;
+    border-radius:12px;
+    padding:25px;
+    margin-top:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* Header */
+
+.bill-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.bill-header h2{
+    font-size:30px;
+    color:#222;
+    font-weight:700;
+}
+
+/* Responsive Table */
+
+.table-responsive{
+    width:100%;
+    overflow-x:auto;
+}
+
+.bill-table{
+    width:100%;
+    min-width:1000px;
+    border-collapse:collapse;
+}
+
+/* Table Header */
+
+.bill-table thead tr{
+    background:#1f2937;
+}
+
+.bill-table th{
+    color:#fff;
+    padding:16px;
+    text-align:center;
+    font-size:15px;
+    font-weight:600;
+    white-space:nowrap;
+}
+
+/* Table Body */
+
+.bill-table td{
+    padding:15px;
+    border-bottom:1px solid #e5e7eb;
+    text-align:center;
+    font-size:15px;
+}
+
+.bill-table tbody tr:hover{
+    background:#f9fafb;
+}
+
+/* Status */
+
+.paid{
+    background:#d1fae5;
+    color:#065f46;
+    padding:6px 14px;
+    border-radius:20px;
+    font-weight:600;
+    display:inline-block;
+}
+
+.unpaid{
+    background:#fee2e2;
+    color:#991b1b;
+    padding:6px 14px;
+    border-radius:20px;
+    font-weight:600;
+    display:inline-block;
+}
+
+/* Action Buttons */
+
+.action-buttons{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+}
+
+/* Print Button */
+
+.print-btn{
+    background:#ff7a00;
+    color:#fff;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:14px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.print-btn:hover{
+    background:#e56b00;
+    transform:translateY(-2px);
+}
+
+/* Delete Button */
+
+.delete-btn{
+    background:#ef4444;
+    color:#fff;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:14px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.delete-btn:hover{
+    background:#dc2626;
+    transform:translateY(-2px);
+}
+
+/* Empty Data */
+
+.no-data{
+    text-align:center;
+    font-size:18px;
+    color:#666;
+    padding:40px;
+}
+
+/* Scrollbar */
+
+.table-responsive::-webkit-scrollbar{
+    height:8px;
+}
+
+.table-responsive::-webkit-scrollbar-thumb{
+    background:#bdbdbd;
+    border-radius:20px;
+}
+
+.table-responsive::-webkit-scrollbar-track{
+    background:#eee;
+}
+
+/* ===========================
+   TABLET
+=========================== */
+
+@media(max-width:992px){
+
+.bill-management{
+    padding:20px;
+}
+
+.bill-header h2{
+    font-size:26px;
+}
+
+.bill-table th,
+.bill-table td{
+    padding:14px;
+}
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+.bill-management{
+    padding:15px;
+    border-radius:8px;
+}
+
+.bill-header{
+    flex-direction:column;
+    align-items:flex-start;
+}
+
+.bill-header h2{
+    font-size:24px;
+}
+
+.bill-table{
+    min-width:900px;
+}
+
+.print-btn,
+.delete-btn{
+    padding:8px 14px;
+    font-size:13px;
+}
+
+}
+
+/* ===========================
+   SMALL MOBILE
+=========================== */
+
+@media(max-width:480px){
+
+.bill-management{
+    padding:12px;
+}
+
+.bill-header h2{
+    font-size:22px;
+}
+
+.print-btn,
+.delete-btn{
+    font-size:12px;
+    padding:7px 12px;
+}
+
+}

@@ -1,0 +1,216 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&display=swap");
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    padding:25px;
+    background:#ececec;
+    font-family:"Roboto Mono",monospace;
+}
+
+.bill-page{
+    width:80mm;
+    max-width:100%;
+    margin:auto;
+    background:#fff;
+    padding:12px;
+    border-radius:8px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.hotel-name{
+    text-align:center;
+    font-size:24px;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+.hotel-address,
+.hotel-phone{
+    text-align:center;
+    font-size:12px;
+    margin-top:3px;
+    line-height:1.5;
+}
+
+.bill-title{
+    text-align:center;
+    font-size:16px;
+    font-weight:700;
+    text-transform:uppercase;
+    margin:12px 0;
+}
+
+.bill-info{
+    font-size:12px;
+    line-height:1.8;
+}
+
+.bill-info p{
+    display:flex;
+    justify-content:space-between;
+    margin:2px 0;
+}
+
+hr{
+    border:none;
+    border-top:1px dashed #000;
+    margin:10px 0;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:12px;
+}
+
+thead tr{
+    border-bottom:1px dashed #000;
+}
+
+th{
+    padding:6px 3px;
+    font-weight:700;
+}
+
+td{
+    padding:6px 3px;
+    border-bottom:1px dotted #ddd;
+}
+
+th:first-child,
+td:first-child{
+    text-align:left;
+    width:45%;
+}
+
+th:nth-child(2),
+td:nth-child(2){
+    text-align:center;
+    width:15%;
+}
+
+th:nth-child(3),
+td:nth-child(3){
+    text-align:right;
+    width:20%;
+}
+
+th:nth-child(4),
+td:nth-child(4){
+    text-align:right;
+    width:20%;
+}
+
+.total-section{
+    margin-top:12px;
+}
+
+.total-row{
+    display:flex;
+    justify-content:space-between;
+    font-size:17px;
+    font-weight:700;
+    padding:4px 0;
+}
+
+.grand-total{
+    border-top:1px dashed #000;
+    margin-top:8px;
+    padding-top:8px;
+    font-size:20px;
+}
+
+.thankyou{
+    margin-top:18px;
+    text-align:center;
+    font-size:12px;
+    line-height:1.7;
+    font-weight:700;
+}
+
+.print-btn{
+    width:100%;
+    margin-top:20px;
+    padding:12px;
+    border:none;
+    border-radius:6px;
+    background:#ff7b00;
+    color:#fff;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.print-btn:hover{
+    background:#e66b00;
+}
+
+@media(max-width:600px){
+
+body{
+    padding:0;
+    background:#fff;
+}
+
+.bill-page{
+    width:100%;
+    border-radius:0;
+    box-shadow:none;
+    padding:12px;
+}
+
+.hotel-name{
+    font-size:22px;
+}
+
+.bill-title{
+    font-size:15px;
+}
+
+table{
+    font-size:11px;
+}
+
+.total-row{
+    font-size:16px;
+}
+
+.grand-total{
+    font-size:18px;
+}
+
+}
+
+@media print{
+
+body{
+    margin:0;
+    padding:0;
+    background:#fff;
+}
+
+.bill-page{
+    width:80mm;
+    margin:0;
+    padding:5mm;
+    border:none;
+    border-radius:0;
+    box-shadow:none;
+}
+
+.print-btn{
+    display:none;
+}
+
+@page{
+    size:80mm auto;
+    margin:2mm;
+}
+
+}
