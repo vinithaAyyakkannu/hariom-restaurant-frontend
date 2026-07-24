@@ -58,18 +58,14 @@ function MenuSection() {
 
 
     const categories = [
-
-        "All",
-
-        "Dosa",
-
-        "Idli",
-
-        "Uthappam",
-
-        "Drinks"
-
-    ];
+    "All",
+    ...new Set(
+        menus.map(
+            menu => menu.category?.name
+            .filter(Boolean)
+        )
+    )
+];
 
 
     const filteredMenus = menus.filter((menu) => {
@@ -79,8 +75,8 @@ function MenuSection() {
             .includes(search.toLowerCase());
 
         const categoryMatch =
-            category === "All" ||
-            menu.categoryName === category;
+    category === "All" ||
+    menu.category?.name === category;
 
         return searchMatch && categoryMatch;
 
