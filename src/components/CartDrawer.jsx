@@ -70,7 +70,7 @@ function CartDrawer({
                                 >
 
                                     <img
-                                        src={`http://localhost:8080/uploads/${item.image}`}
+                                        src={`https://hariom-restaurant-backend-3.onrender.com/uploads/${item.image}`}
                                         alt={item.name}
                                     />
 

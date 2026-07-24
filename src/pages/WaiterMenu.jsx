@@ -66,7 +66,7 @@ function WaiterMenu() {
     try {
 
         const response = await axios.get(
-            `http://localhost:8080/api/orders/table/${tableNumber}`
+            `https://hariom-restaurant-backend-3.onrender.com/api/orders/table/${tableNumber}`
         );
 
         setRunningOrder(response.data);
@@ -209,7 +209,7 @@ const confirmParcel = async (payment) => {
 
         const response = await axios.post(
 
-            "http://localhost:8080/api/orders",
+            "https://hariom-restaurant-backend-3.onrender.com/api/orders",
 
             order
 
@@ -276,7 +276,7 @@ const confirmParcel = async (payment) => {
         if (isParcel) {
 
             await axios.post(
-                "http://localhost:8080/api/orders",
+                "https://hariom-restaurant-backend-3.onrender.com/api/orders",
                 order
             );
 
@@ -285,7 +285,7 @@ const confirmParcel = async (payment) => {
         } else if (runningOrder == null) {
 
             await axios.post(
-                "http://localhost:8080/api/orders",
+                "https://hariom-restaurant-backend-3.onrender.com/api/orders",
                 order
             );
 
@@ -294,7 +294,7 @@ const confirmParcel = async (payment) => {
         } else {
 
             await axios.post(
-                `http://localhost:8080/api/orders/${runningOrder.id}/items`,
+                `https://hariom-restaurant-backend-3.onrender.com/api/orders/${runningOrder.id}/items`,
                 order
             );
 
@@ -411,7 +411,7 @@ const confirmParcel = async (payment) => {
                 <div className="menu-card" key={menu.id}>
 
                     <img
-                        src={`http://localhost:8080/uploads/${menu.image}`}
+                        src={`https://hariom-restaurant-backend-3.onrender.com/uploads/${menu.image}`}
                         alt={menu.name}
                     />
 

@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "http://localhost:8080/api/bills";
+const API = "https://hariom-restaurant-backend-3.onrender.com/api/bills";
 
 export const getBills = () => axios.get(API);
 

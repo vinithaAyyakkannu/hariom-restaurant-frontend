@@ -31,7 +31,7 @@ function UserManagement() {
         try{
 
             const response=await axios.get(
-                "http://localhost:8080/api/users"
+                "https://hariom-restaurant-backend-3.onrender.com/api/users"
             );
 
             setUsers(response.data);
@@ -79,7 +79,7 @@ function UserManagement() {
 
                 await axios.put(
 
-                    `http://localhost:8080/api/users/${editingId}`,
+                    `https://hariom-restaurant-backend-3.onrender.com/api/users/${editingId}`,
 
                     form
 
@@ -93,7 +93,7 @@ function UserManagement() {
 
                 await axios.post(
 
-                    "http://localhost:8080/api/users",
+                    "https://hariom-restaurant-backend-3.onrender.com/api/users",
 
                     form
 
@@ -143,7 +143,7 @@ function UserManagement() {
 
             await axios.delete(
 
-                `http://localhost:8080/api/users/${id}`
+                `https://hariom-restaurant-backend-3.onrender.com/api/users/${id}`
 
             );
 
@@ -165,7 +165,7 @@ function UserManagement() {
 
             await axios.put(
 
-                `http://localhost:8080/api/users/${user.id}/status?active=${!user.active}`
+                `https://hariom-restaurant-backend-3.onrender.com/api/users/${user.id}/status?active=${!user.active}`
 
             );
 

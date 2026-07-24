@@ -30,7 +30,7 @@ function WaiterLogin() {
 
             const response = await axios.post(
 
-                "http://localhost:8080/api/waiters/login",
+                "https://hariom-restaurant-backend-3.onrender.com/api/waiters/login",
 
                 {
                     email,

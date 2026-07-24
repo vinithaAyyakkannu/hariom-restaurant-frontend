@@ -11,7 +11,7 @@ function OrderStatus() {
 
         if(customerName){
 
-            axios.get(`http://localhost:8080/api/orders/customer/${customerName}`)
+            axios.get(`https://hariom-restaurant-backend-3.onrender.com/api/orders/customer/${customerName}`)
             .then(res=>{
                 setOrders(res.data);
             });

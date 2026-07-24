@@ -61,7 +61,7 @@ function Checkout() {
         try {
 
             await axios.post(
-                "http://localhost:8080/api/orders",
+                "https://hariom-restaurant-backend-3.onrender.com/api/orders",
                 order
             );
 

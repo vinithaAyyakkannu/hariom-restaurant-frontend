@@ -31,7 +31,7 @@ function Feedback() {
             setLoading(true);
 
             await axios.post(
-                "http://localhost:8080/api/feedback",
+                "https://hariom-restaurant-backend-3.onrender.com/api/feedback",
                 {
                     customerName,
                     rating,

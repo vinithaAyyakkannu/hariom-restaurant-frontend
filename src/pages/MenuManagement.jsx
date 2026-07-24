@@ -47,7 +47,7 @@ function MenuManagement() {
 
     const loadMenus = () => {
 
-        axios.get("http://localhost:8080/api/menu")
+        axios.get("https://hariom-restaurant-backend-3.onrender.com/api/menu")
 
             .then((res) => {
 
@@ -61,7 +61,7 @@ function MenuManagement() {
 
     const loadCategories = () => {
 
-        axios.get("http://localhost:8080/api/categories")
+        axios.get("https://hariom-restaurant-backend-3.onrender.com/api/categories")
 
             .then((res) => {
 
@@ -153,7 +153,7 @@ function MenuManagement() {
 
             axios.post(
 
-                "http://localhost:8080/api/menu",
+                "https://hariom-restaurant-backend-3.onrender.com/api/menu",
 
                 menu
 
@@ -177,7 +177,7 @@ function MenuManagement() {
 
             axios.put(
 
-                `http://localhost:8080/api/menu/${editId}`,
+                `https://hariom-restaurant-backend-3.onrender.com/api/menu/${editId}`,
 
                 menu
 
@@ -243,7 +243,7 @@ function MenuManagement() {
 
         axios.delete(
 
-            `http://localhost:8080/api/menu/${id}`
+            `https://hariom-restaurant-backend-3.onrender.com/api/menu/${id}`
 
         )
 

@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:8080/api/payments";
+const API_URL = "https://hariom-restaurant-backend-3.onrender.com/api/payments";
 
 export const getPayments = () =>
     axios.get(API_URL);

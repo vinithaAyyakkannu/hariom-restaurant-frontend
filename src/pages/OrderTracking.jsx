@@ -21,7 +21,7 @@ function OrderTracking() {
         try {
 
             const response = await axios.get(
-                `http://localhost:8080/api/orders/${orderId}`
+                `https://hariom-restaurant-backend-3.onrender.com/api/orders/${orderId}`
             );
 
             setOrder(response.data);

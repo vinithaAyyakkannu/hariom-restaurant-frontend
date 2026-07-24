@@ -147,7 +147,7 @@ const loadSettings = async () => {
     className="qr-image"
     src={
         settings?.paymentQr
-            ? "http://localhost:8080/uploads/" + settings.paymentQr
+            ? "https://hariom-restaurant-backend-3.onrender.com/uploads/" + settings.paymentQr
             : "/images/payment.png"
     }
     alt="Payment QR"

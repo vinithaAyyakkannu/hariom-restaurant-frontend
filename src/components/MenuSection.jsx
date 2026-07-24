@@ -38,7 +38,7 @@ function MenuSection() {
     useEffect(() => {
 
         axios
-            .get("http://localhost:8080/api/menu")
+            .get("https://hariom-restaurant-backend-3.onrender.com/api/menu")
             .then((res) => {
 
                 setMenus(res.data);
@@ -235,7 +235,7 @@ function MenuSection() {
                 <img
                     src={
                         menu.image
-                            ? `http://localhost:8080/uploads/${menu.image}`
+                            ? `https://hariom-restaurant-backend-3.onrender.com/uploads/${menu.image}`
                             : "/food-placeholder.jpg"
                     }
                     alt={menu.name}
