@@ -57,14 +57,13 @@ function MenuSection() {
     }, []);
 
 
-    const categories = [
-    "All",
-    ...new Set(
-        menus.map(
-            menu => menu.category?.name
-            .filter(Boolean)
-        )
-    )
+   const categories = [
+  "All",
+  ...new Set(
+    menus
+      .map(menu => menu.category?.name)
+      .filter(Boolean)
+  )
 ];
 
 
