@@ -39,7 +39,7 @@ function Login() {
             setLoading(true);
 
             const response = await axios.post(
-                "https://hariom-restaurant-backend-3.onrender.com/api/auth/login",
+                "https://hariom-restaurant-backend-3.onrender.com/api/users/login",
                 {
                     username,
                     password
@@ -54,7 +54,7 @@ function Login() {
 
             }
 
-            localStorage.setItem("token", response.data.token);
+            localStorage.setItem("user", JSON.stringify(response.data));
             localStorage.setItem("username", response.data.username);
             localStorage.setItem("role", response.data.role);
 

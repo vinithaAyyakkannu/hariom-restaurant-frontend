@@ -7,7 +7,7 @@ function WaiterLogin() {
 
     const navigate = useNavigate();
 
-    const [email, setEmail] = useState("");
+    const [username, setUsername] = useState("");
 
     const [password, setPassword] = useState("");
 
@@ -17,10 +17,8 @@ function WaiterLogin() {
 
         e.preventDefault();
 
-        if (email === "" || password === "") {
-
-            alert("Please enter Email and Password");
-
+        if (!username || !password) {
+            alert("Please enter Username and Password");
             return;
         }
 
@@ -29,14 +27,11 @@ function WaiterLogin() {
             setLoading(true);
 
             const response = await axios.post(
-
-                "https://hariom-restaurant-backend-3.onrender.com/api/waiters/login",
-
+                "https://hariom-restaurant-backend-3.onrender.com/api/users/login",
                 {
-                    email,
+                    username,
                     password
                 }
-
             );
 
             localStorage.setItem(
@@ -48,15 +43,16 @@ function WaiterLogin() {
 
             navigate("/waiter-dashboard");
 
-        }
+        } catch (error) {
 
-        catch (error) {
+            if (error.response?.status === 401) {
+                alert("Invalid Username or Password");
+            } else {
+                alert("Unable to connect to server");
+                console.error(error);
+            }
 
-            alert("Invalid Email or Password");
-
-        }
-
-        finally {
+        } finally {
 
             setLoading(false);
 
@@ -77,29 +73,21 @@ function WaiterLogin() {
                 <form onSubmit={login}>
 
                     <input
-                        type="email"
-                        placeholder="Email"
-                        value={email}
-                        onChange={(e)=>setEmail(e.target.value)}
+                        type="text"
+                        placeholder="Username"
+                        value={username}
+                        onChange={(e) => setUsername(e.target.value)}
                     />
 
                     <input
                         type="password"
                         placeholder="Password"
                         value={password}
-                        onChange={(e)=>setPassword(e.target.value)}
+                        onChange={(e) => setPassword(e.target.value)}
                     />
 
-                    <button type="submit">
-
-                        {
-                            loading
-                            ?
-                            "Logging..."
-                            :
-                            "Login"
-                        }
-
+                    <button type="submit" disabled={loading}>
+                        {loading ? "Logging..." : "Login"}
                     </button>
 
                 </form>
