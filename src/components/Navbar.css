@@ -21,7 +21,7 @@
     background:rgba(255,255,255,.92);
     backdrop-filter:blur(15px);
     box-shadow:0 8px 20px rgba(0,0,0,.08);
-    z-index:1000;
+    z-index: index 10000;;
     transition:.35s;
 }
 
@@ -186,11 +186,19 @@
 /* ===========================
    TABLET
 =========================== */
-
-@media(max-width:992px){
+@media (max-width:992px){
 
 .navbar{
+    height:70px;
     padding:0 20px;
+}
+
+.logo h2{
+    font-size:22px;
+}
+
+.logo p{
+    display:none;
 }
 
 .admin-btn{
@@ -199,33 +207,33 @@
 
 .mobile-btn{
     display:block;
-}
-
-.logo h2{
-    font-size:24px;
-}
-
-.logo p{
-    display:none;
+    z-index:10001;
 }
 
 /* Mobile Menu */
 
 .nav-links{
-
     position:fixed;
-    top:80px;
+    top:70px;
     left:-100%;
-    width:280px;
-    height:calc(100vh - 80px);
-    background:#fff;
+    width:100%;
+    height:calc(100vh - 70px);
+
+    display:flex;
     flex-direction:column;
-    align-items:flex-start;
+
+    align-items:center;
     justify-content:flex-start;
-    gap:0;
-    padding:25px;
-    transition:.4s;
-    box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+    padding:40px 0;
+
+    gap:20px;
+
+    background:#ffffff;
+
+    transition:left .35s ease;
+
+    z-index:9999;
 }
 
 .nav-links.active{
@@ -234,13 +242,14 @@
 
 .nav-links li{
     width:100%;
-    border-bottom:1px solid #eee;
+    text-align:center;
 }
 
 .nav-links a{
     display:block;
     width:100%;
-    padding:18px 10px;
+    padding:15px;
+    font-size:20px;
 }
 
 .mobile-admin{
