@@ -17,9 +17,13 @@
     display:flex;
     align-items:center;
     justify-content:space-between;
-    padding:120px 8%;
+
+    padding:180px 8% 80px;   /* Increased top padding */
+
     overflow:hidden;
     background:linear-gradient(135deg,#fffdf8,#fff6eb);
+
+    margin-top:80px;          /* Navbar height */
 }
 
 /* Background Shapes */
@@ -267,7 +271,7 @@ width:450px;
 .hero{
 flex-direction:column-reverse;
 text-align:center;
-padding:130px 6% 80px;
+padding:170px 6% 80px;
 }
 
 .hero-content{
@@ -308,7 +312,7 @@ justify-content:center;
 @media(max-width:768px){
 
 .hero{
-padding:120px 20px 60px;
+padding:150px 20px 60px;
 }
 
 .hero h1{
@@ -360,7 +364,7 @@ font-size:28px;
 @media(max-width:480px){
 
 .hero{
-padding:110px 15px 50px;
+padding:140px 15px 50px;
 }
 
 .tag{

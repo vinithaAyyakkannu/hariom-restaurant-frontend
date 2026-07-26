@@ -81,7 +81,7 @@ function Hero() {
             <div className="hero-image">
 
                 <img
-    src="/images/hero.jpg"
+    src="/hero.jpg"
     alt="HariOm Dosa"
     className="hero-image"
 />
