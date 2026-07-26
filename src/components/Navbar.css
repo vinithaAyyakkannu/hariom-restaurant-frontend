@@ -9,20 +9,20 @@
 =========================== */
 
 .navbar{
-    position:fixed;
-    top:0;
-    left:0;
-    width:100%;
-    height:80px;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:0 60px;
-    background:rgba(255,255,255,.92);
-    backdrop-filter:blur(15px);
-    box-shadow:0 8px 20px rgba(0,0,0,.08);
-    z-index: index 10000;;
-    transition:.35s;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 60px;
+    background: rgba(255,255,255,.92);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+    z-index: 10000;
+    transition: .35s;
 }
 
 .navbar.sticky{

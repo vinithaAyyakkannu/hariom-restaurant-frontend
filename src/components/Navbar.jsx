@@ -24,6 +24,24 @@ function Navbar() {
 
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+  useEffect(() => {
+  document.body.style.overflow = menuOpen ? "hidden" : "auto";
+
+  return () => {
+    document.body.style.overflow = "auto";
+  };
+}, [menuOpen]);
+useEffect(() => {
+  const handleResize = () => {
+    if (window.innerWidth > 992) {
+      setMenuOpen(false);
+    }
+  };
+
+  window.addEventListener("resize", handleResize);
+
+  return () => window.removeEventListener("resize", handleResize);
+}, []);
 
   // Close mobile menu
   const closeMenu = () => {
