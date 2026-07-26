@@ -1,142 +1,120 @@
 import { Link, NavLink } from "react-router-dom";
-import { FaShoppingCart, FaUserCircle, FaBars, FaTimes } from "react-icons/fa";
+import {
+  FaShoppingCart,
+  FaUserCircle,
+  FaBars,
+  FaTimes,
+} from "react-icons/fa";
 import { useCart } from "../context/CartContext";
 import { useEffect, useState } from "react";
 import "./Navbar.css";
 
 function Navbar() {
+  const { cartItems } = useCart();
 
-    const { cartItems } = useCart();
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [sticky, setSticky] = useState(false);
 
-    const [menuOpen, setMenuOpen] = useState(false);
+  useEffect(() => {
+    const handleScroll = () => {
+      setSticky(window.scrollY > 50);
+    };
 
-    const [sticky, setSticky] = useState(false);
+    window.addEventListener("scroll", handleScroll);
 
-    useEffect(() => {
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
-        const handleScroll = () => {
+  // Close mobile menu
+  const closeMenu = () => {
+    setMenuOpen(false);
+  };
 
-            setSticky(window.scrollY > 50);
+  return (
+    <nav className={sticky ? "navbar sticky" : "navbar"}>
+      {/* Logo */}
+      <div className="logo">
+        <Link to="/" onClick={closeMenu}>
+          <div className="logo-text">
+            <h2>HariOm Dosa</h2>
+            <p>Authentic South Indian Taste</p>
+          </div>
+        </Link>
+      </div>
 
-        };
+      {/* Navigation Links */}
+      <ul className={menuOpen ? "nav-links active" : "nav-links"}>
+        <li>
+          <a href="/#menu" onClick={closeMenu}>
+            Menu
+          </a>
+        </li>
 
-        window.addEventListener("scroll", handleScroll);
+        <li>
+          <a href="/#about" onClick={closeMenu}>
+            About
+          </a>
+        </li>
 
-        return () => window.removeEventListener("scroll", handleScroll);
+        <li>
+          <a href="/#contact" onClick={closeMenu}>
+            📞 Contact
+          </a>
+        </li>
 
-    }, []);
+        <li>
+          <NavLink to="/feedback" onClick={closeMenu}>
+            ⭐ Reviews
+          </NavLink>
+        </li>
 
-    return (
+        <li>
+          <NavLink to="/track-order" onClick={closeMenu}>
+            📦 Track Order
+          </NavLink>
+        </li>
 
-        <nav className={sticky ? "navbar sticky" : "navbar"}>
+        <li>
+          <NavLink to="/waiter-login" onClick={closeMenu}>
+            👨‍🍳 Waiter Login
+          </NavLink>
+        </li>
 
-            <div className="logo">
+        {/* Mobile Admin Button */}
+        <li className="mobile-admin">
+          <NavLink to="/login" onClick={closeMenu}>
+            🔐 Admin Login
+          </NavLink>
+        </li>
+      </ul>
 
-                <Link to="/">
+      {/* Right Side */}
+      <div className="nav-right">
+        {/* Desktop Admin */}
+        <Link className="admin-btn" to="/login">
+          <FaUserCircle />
+          Admin
+        </Link>
 
-                    <img
-                        src="/logo.png"
-                        alt="HariOm Dosa"
-                    />
+        {/* Cart */}
+        <Link className="cart-btn" to="/cart">
+          <FaShoppingCart />
 
-                    <div>
+          {cartItems.length > 0 && (
+            <span>{cartItems.length}</span>
+          )}
+        </Link>
 
-                        <h2>HariOm Dosa</h2>
-
-                        <p>Authentic South Indian Taste</p>
-
-                    </div>
-
-                </Link>
-
-            </div>
-
-            <ul className={menuOpen ? "nav-links active" : "nav-links"}>
-                <li>
-    <a href="/#menu">Menu</a>
-</li>
-
-<li>
-    <a href="/#about">About</a>
-</li>
-
-<li>
-    <a href="/#contact">Contact</a>
-</li>
-
-<li>
-    <NavLink to="/feedback">Reviews</NavLink>
-</li>
-
-                <li>
-                    <NavLink to="/track-order">
-                        Track Order
-                    </NavLink>
-                </li>
-                 <li>
-                    <NavLink to="/waiter-login">waiterlogin</NavLink>
-                </li>
-            </ul>
-
-            <div className="nav-right">
-
-                <Link
-                    className="admin-btn"
-                    to="/login"
-                >
-                    <FaUserCircle />
-                    Admin
-                </Link>
-
-                <Link
-                    className="cart-btn"
-                    to="/cart"
-                >
-
-                    <FaShoppingCart />
-
-                    {
-
-                        cartItems.length > 0 &&
-
-                        <span>
-
-                            {cartItems.length}
-
-                        </span>
-
-                    }
-
-                </Link>
-
-                <button
-
-                    className="mobile-btn"
-
-                    onClick={() => setMenuOpen(!menuOpen)}
-
-                >
-
-                    {
-
-                        menuOpen ?
-
-                            <FaTimes />
-
-                            :
-
-                            <FaBars />
-
-                    }
-
-                </button>
-
-            </div>
-
-        </nav>
-
-    );
-
+        {/* Mobile Menu Button */}
+        <button
+          className="mobile-btn"
+          onClick={() => setMenuOpen(!menuOpen)}
+        >
+          {menuOpen ? <FaTimes /> : <FaBars />}
+        </button>
+      </div>
+    </nav>
+  );
 }
 
 export default Navbar;
